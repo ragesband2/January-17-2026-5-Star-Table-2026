@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5 Star Table 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e, #16213e);
+            color: #fff;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+            color: #f39c12;
+            text-shadow: 0 0 10px rgba(243, 156, 18, 0.7);
+        }
+        
+        .star-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 20px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+        
+        .star-table th, .star-table td {
+            padding: 15px;
+            text-align: center;
+            border: 1px solid #34495e;
+        }
+        
+        .star-table th {
+            background-color: #2c3e50;
+            color: #f39c12;
+            font-size: 1.2rem;
+        }
+        
+        .star-table tr:nth-child(even) {
+            background-color: rgba(52, 73, 94, 0.5);
+        }
+        
+        .star-table tr:hover {
+            background-color: rgba(52, 73, 94, 0.8);
+        }
+        
+        .star-img {
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            object-fit: cover;
+            transition: filter 2s ease, box-shadow 0.5s ease;
+            cursor: pointer;
+        }
+        
+        .star-img:hover {
+            filter: hue-rotate(180deg) saturate(1.5);
+            box-shadow: 0 0 20px #f39c12;
+        }
+        
+        .star-rating {
+            font-size: 1.5rem;
+            color: #f39c12;
+        }
+        
+        .speakable {
+            cursor: pointer;
+            transition: color 0.3s ease, text-shadow 0.3s ease;
+        }
+        
+        .speakable:hover {
+            color: #f39c12;
+            text-shadow: 0 0 10px rgba(243, 156, 18, 0.7);
+        }
+        
+        .controls {
+            margin: 20px 0;
+            text-align: center;
+        }
+        
+        .voice-select {
+            padding: 10px 15px;
+            background-color: #2c3e50;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            margin: 0 10px;
+            cursor: pointer;
+        }
+        
+        .voice-select:hover {
+            background-color: #34495e;
+        }
+        
+        .notification {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background-color: rgba(46, 204, 113, 0.8);
+            color: white;
+            padding: 15px 20px;
+            border-radius: 5px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+            transform: translateY(100px);
+            opacity: 0;
+            transition: transform 0.3s ease, opacity 0.3s ease;
+        }
+        
+        .notification.show {
+            transform: translateY(0);
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 class="speakable" data-text="5 Star Table 2026">5 Star Table 2026</h1>
+        
+        <div class="controls">
+            <label for="voiceSelect" class="speakable" data-text="Piliin ang boses:">Piliin ang boses:</label>
+            <select id="voiceSelect" class="voice-select">
+                <option value="female">Babae</option>
+                <option value="male">Lalaki</option>
+            </select>
+        </div>
+        
+        <table class="star-table">
+            <thead>
+                <tr>
+                    <th class="speakable" data-text="Larawan">Larawan</th>
+                    <th class="speakable" data-text="Pangalan">Pangalan</th>
+                    <th class="speakable" data-text="Propesyon">Propesyon</th>
+                    <th class="speakable" data-text="Rating">Rating</th>
+                    <th class="speakable" data-text="Deskripsyon">Deskripsyon</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><img src="https://picsum.photos/seed/star1/100/100.jpg" alt="Star 1" class="star-img"></td>
+                    <td class="speakable" data-text="Juan Dela Cruz">Juan Dela Cruz</td>
+                    <td class="speakable" data-text="Aktor">Aktor</td>
+                    <td class="star-rating">★★★★★</td>
+                    <td class="speakable" data-text="Kilalang aktor sa industriya ng pelikula.">Kilalang aktor sa industriya ng pelikula.</td>
+                </tr>
+                <tr>
+                    <td><img src="https://picsum.photos/seed/star2/100/100.jpg" alt="Star 2" class="star-img"></td>
+                    <td class="speakable" data-text="Maria Santos">Maria Santos</td>
+                    <td class="speakable" data-text="Mang-aawit">Mang-aawit</td>
+                    <td class="star-rating">★★★★★</td>
+                    <td class="speakable" data-text="Multi-awarded singer na may boses na ginto.">Multi-awarded singer na may boses na ginto.</td>
+                </tr>
+                <tr>
+                    <td><img src="https://picsum.photos/seed/star3/100/100.jpg" alt="Star 3" class="star-img"></td>
+                    <td class="speakable" data-text="Antonio Reyes">Antonio Reyes</td>
+                    <td class="speakable" data-text="Direktor">Direktor</td>
+                    <td class="star-rating">★★★★★</td>
+                    <td class="speakable" data-text="Visionary director na nagdudulot ng mga pelikulang paalala.">Visionary director na nagdudulot ng mga pelikulang paalala.</td>
+                </tr>
+                <tr>
+                    <td><img src="https://picsum.photos/seed/star4/100/100.jpg" alt="Star 4" class="star-img"></td>
+                    <td class="speakable" data-text="Carmela Fernandez">Carmela Fernandez</td>
+                    <td class="speakable" data-text="Manunulat">Manunulat</td>
+                    <td class="star-rating">★★★★★</td>
+                    <td class="speakable" data-text="Best-selling author ng mga nobelang nagbibigay inspirasyon.">Best-selling author ng mga nobelang nagbibigay inspirasyon.</td>
+                </tr>
+                <tr>
+                    <td><img src="https://picsum.photos/seed/star5/100/100.jpg" alt="Star 5" class="star-img"></td>
+                    <td class="speakable" data-text="Roberto Lim">Roberto Lim</td>
+                    <td class="speakable" data-text="Kompositor">Kompositor</td>
+                    <td class="star-rating">★★★★★</td>
+                    <td class="speakable" data-text="Musical genius na lumilikha ng mga awiting naging klasiko.">Musical genius na lumilikha ng mga awiting naging klasiko.</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+    
+    <div id="notification" class="notification"></div>
+    
+    <script>
+        // Check if browser supports speech synthesis
+        if ('speechSynthesis' in window) {
+            // Get all speakable elements
+            const speakableElements = document.querySelectorAll('.speakable');
+            const voiceSelect = document.getElementById('voiceSelect');
+            const notification = document.getElementById('notification');
+            
+            // Store available voices
+            let voices = [];
+            
+            // Update list of available voices
+            function updateVoices() {
+                voices = window.speechSynthesis.getVoices();
+            }
+            
+            // Initial voice list update
+            updateVoices();
+            
+            // Update voices when they change
+            window.speechSynthesis.onvoiceschanged = updateVoices;
+            
+            // Function to show notification
+            function showNotification(message) {
+                notification.textContent = message;
+                notification.classList.add('show');
+                
+                setTimeout(() => {
+                    notification.classList.remove('show');
+                }, 3000);
+            }
+            
+            // Function to speak text
+            function speakText(text, gender) {
+                // Cancel any ongoing speech
+                window.speechSynthesis.cancel();
+                
+                // Create a new utterance
+                const utterance = new SpeechSynthesisUtterance(text);
+                
+                // Set language to Tagalog (Filipino)
+                utterance.lang = 'tl-PH';
+                
+                // Find a voice that matches the gender preference
+                let selectedVoice = null;
+                
+                if (voices.length > 0) {
+                    if (gender === 'male') {
+                        // Try to find a male voice
+                        selectedVoice = voices.find(voice => 
+                            voice.name.includes('Male') || 
+                            voice.name.includes('male') ||
+                            voice.name.includes('Lalaki') ||
+                            voice.name.includes('David') ||
+                            voice.name.includes('Alex')
+                        );
+                    } else {
+                        // Try to find a female voice
+                        selectedVoice = voices.find(voice => 
+                            voice.name.includes('Female') || 
+                            voice.name.includes('female') ||
+                            voice.name.includes('Babae') ||
+                            voice.name.includes('Karen') ||
+                            voice.name.includes('Samantha')
+                        );
+                    }
+                    
+                    // If no specific gender voice found, use the first available voice
+                    if (!selectedVoice) {
+                        selectedVoice = voices[0];
+                        showNotification(`Ginamit ang default na boses: ${selectedVoice.name}`);
+                    } else {
+                        showNotification(`Ginamit ang boses na: ${selectedVoice.name}`);
+                    }
+                    
+                    utterance.voice = selectedVoice;
+                }
+                
+                // Speak the text
+                window.speechSynthesis.speak(utterance);
+            }
+            
+            // Add click event to all speakable elements
+            speakableElements.forEach(element => {
+                element.addEventListener('click', () => {
+                    const text = element.getAttribute('data-text');
+                    const selectedGender = voiceSelect.value;
+                    speakText(text, selectedGender);
+                });
+            });
+            
+            // Add click event to star images
+            const starImages = document.querySelectorAll('.star-img');
+            starImages.forEach((img, index) => {
+                img.addEventListener('click', () => {
+                    const text = `Ito ang larawan ng bituin numero ${index + 1}`;
+                    const selectedGender = voiceSelect.value;
+                    speakText(text, selectedGender);
+                });
+            });
+        } else {
+            // Browser doesn't support speech synthesis
+            const notification = document.getElementById('notification');
+            notification.textContent = 'Ang iyong browser ay hindi suportado ang text-to-speech functionality.';
+            notification.style.backgroundColor = 'rgba(231, 76, 60, 0.8)';
+            notification.classList.add('show');
+        }
+    </script>
+</body>
+</html>
